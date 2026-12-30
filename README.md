@@ -1,15 +1,15 @@
 > [!TIP]
 > **SystemTrayMenu 3 is here:** rewritten from scratch for Windows, macOS and Linux, with live updates. It opens in 5 ms, needs about 20 MB of memory and takes over your settings from version 1 at first start.
-> Try it free for 14 days, then €4.99 once: no subscription, one license for all your computers. https://hofknecht.eu/systemtraymenu/en.html?ref=v1-readme
+> Try it free for 14 days, then €4.99 once: no subscription, one license for all your computers. https://systemtraymenu.com/en.html?ref=v1-readme
 >
 > Version 1 here on GitHub stays free and keeps working.
 > Bought version 1 in the Microsoft Store? You'll get version 3 there as an update at no extra cost.
 >
-> Deutsch: SystemTrayMenu 3 ist da, Infos und Download: https://hofknecht.eu/systemtraymenu/?ref=v1-readme
+> Deutsch: SystemTrayMenu 3 ist da, Infos und Download: https://systemtraymenu.com/?ref=v1-readme
 >
-> 中文：SystemTrayMenu 3 已发布，全新打造，界面为简体中文。介绍和下载：https://hofknecht.eu/systemtraymenu/zh.html?ref=v1-readme
+> 中文：SystemTrayMenu 3 已发布，全新打造，界面为简体中文。介绍和下载：https://systemtraymenu.com/zh.html?ref=v1-readme
 >
-> [Français](https://hofknecht.eu/systemtraymenu/fr.html?ref=v1-readme) · [Español](https://hofknecht.eu/systemtraymenu/es.html?ref=v1-readme) · [Italiano](https://hofknecht.eu/systemtraymenu/it.html?ref=v1-readme) · [Nederlands](https://hofknecht.eu/systemtraymenu/nl.html?ref=v1-readme) · [Polski](https://hofknecht.eu/systemtraymenu/pl.html?ref=v1-readme)
+> [Français](https://systemtraymenu.com/fr.html?ref=v1-readme) · [Español](https://systemtraymenu.com/es.html?ref=v1-readme) · [Italiano](https://systemtraymenu.com/it.html?ref=v1-readme) · [Nederlands](https://systemtraymenu.com/nl.html?ref=v1-readme) · [Polski](https://systemtraymenu.com/pl.html?ref=v1-readme)
 
 
 <!-- [![Gitter](https://badges.gitter.im/SystemTrayMenu/community.svg)](https://gitter.im/SystemTrayMenu/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) -->
@@ -116,7 +116,7 @@ FAQ
 
 **What about SystemTrayMenu 3?**
 
-Version 3 is the new SystemTrayMenu, rewritten from scratch: for Windows, macOS and Linux, faster, with less memory and with live updates (it installs new versions by itself and checks their signature; can be switched off). At first start it offers to take over your settings from version 1. Try it free for 14 days, then €4.99 once, one license for all your computers: https://hofknecht.eu/systemtraymenu/en.html?ref=v1-readme  
+Version 3 is the new SystemTrayMenu, rewritten from scratch: for Windows, macOS and Linux, faster, with less memory and with live updates (it installs new versions by itself and checks their signature; can be switched off). At first start it offers to take over your settings from version 1. Try it free for 14 days, then €4.99 once, one license for all your computers: https://systemtraymenu.com/en.html?ref=v1-readme  
 Version 1 stays free and keeps working; development continues in version 3. Version 2 (branch v2.x) was never released, version 3 replaces it.  
 Bought version 1 in the Microsoft Store? You'll get version 3 there as an update at no extra cost.  
 Switching: quit version 1 and turn off its autostart, so that Ctrl+Win opens only one menu.
