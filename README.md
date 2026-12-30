@@ -17,7 +17,7 @@
 [![Windows 11 neues Startmenü hinzufügen! - SystemTrayMenu _ PathTM - YouTube](https://user-images.githubusercontent.com/52528841/145684486-44e98d8f-c2ba-42fa-837d-91a6a397549a.png)](https://www.youtube.com/watch?v=xsi4Uv3-ZLg)
 -->
 
-[![Download SystemTrayMenu 3](https://img.shields.io/badge/Download-SystemTrayMenu%203%20for%20Windows%2C%20macOS%2C%20Linux-2ea44f?style=for-the-badge)](https://hofknecht.eu/systemtraymenu/en.html?ref=v1-readme) 
+[![Download SystemTrayMenu 3](https://img.shields.io/badge/Download-SystemTrayMenu%203%20for%20Windows%2C%20macOS%2C%20Linux-2ea44f?style=for-the-badge)](https://systemtraymenu.com/en.html?ref=v1-readme) 
 [![Tweet](https://img.shields.io/badge/Tweet-blue&logo=twitter?&labelColor=white&logo=twitter&color=white)](https://twitter.com/intent/tweet?text=SystemTrayMenu%20is%20an%20open-source%20%27Desktop%20Toolbar%27%20or%20%27Start%20Menu%27%20alternative.%20It%20offers%20a%20clear%2C%20personalized%20menu%20which%20can%20be%20opened%20via%20keyboard%20or%20mouse.%20Files%2C%20links%20and%20folders%20are%20organized%20in%20several%20levels%20as%20drop-down%20menus.%0A%0Ahttps%3A%2F%2Fgithub.com%2FHofknecht%2FSystemTrayMenu%23systemtraymenu%0A%0A)
 [![Facebook](https://img.shields.io/badge/Share-blue&logo=facebook?&labelColor=white&logo=facebook&color=white)](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FHofknecht%2FSystemTrayMenu%23systemtraymenu%0A%0ASystemTrayMenu)
 
@@ -59,7 +59,7 @@ Keyboard shortcuts
 Sources
 ------------------
 
-[![Download SystemTrayMenu 3](https://img.shields.io/badge/Download-SystemTrayMenu%203%20for%20Windows%2C%20macOS%2C%20Linux-2ea44f?style=for-the-badge)](https://hofknecht.eu/systemtraymenu/en.html?ref=v1-readme)
+[![Download SystemTrayMenu 3](https://img.shields.io/badge/Download-SystemTrayMenu%203%20for%20Windows%2C%20macOS%2C%20Linux-2ea44f?style=for-the-badge)](https://systemtraymenu.com/en.html?ref=v1-readme)
 
 <details>
 <summary><sub>Version 1 (Windows only, free, no longer developed)</sub></summary>
